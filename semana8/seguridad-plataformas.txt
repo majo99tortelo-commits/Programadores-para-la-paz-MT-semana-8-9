@@ -1,0 +1,5 @@
+No compartir información sensible.
+Usar contraseñas seguras y de autenticación en dos pasos.
+Proteger la comunicación.
+Registrar accesos.
+Limitar acceso a la información sensible.

@@ -1,0 +1,9 @@
+el comando uname -a muestra lo siguiente:
+MINGW64_NT-10.0-26200 DESKTOP-KJ298GP 3.6.7-fb42d713.x86_64 2026-03-29 11:44 UTC x86_64 Msys
+muestra información básica del sistema operativo y kernel. Útil para
+saber en que entorno se esta trabajando.
+ 
+El comando whoami dice: PC
+
+Conocer esta información es vital porque permite anticipar fallos, optimi
+zar recursos y garantizar que el servidor funcione de manera estable.
