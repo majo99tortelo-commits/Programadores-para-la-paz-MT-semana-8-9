@@ -1,0 +1,14 @@
+Sistema operativo: Es el software que administra los recusos del computador y permite ejecutar programas. También se encarga 
+de la comunicación entre el hadware y las aplicaciones. 
+
+Node.js:Es un entorno de ejecución que permite correr código JavaScript fuera del navegador. Se utiliza para crear servidores
+y aplicaciones web de forma eficiente.
+
+Aplicación server.js: Es el archivo principal donde se escribe la lógica del servidor. Allí se configuran las rutas, las respu-
+estas y el puerto por el que funcionará la aplicación.
+
+Puerto:Es el número que utiliza el servidor para recibir conexiones de los usuarios. Por ejemplo el puerto 3000 permite 
+acceder al servidor desde http://localhost:3000.
+
+Logs: Son registros que muestran lo que ocurre en el servidor mientras se ejecuta. ayudan a detectar errores y verificar 
+que la aplicación funciona correctamente.  

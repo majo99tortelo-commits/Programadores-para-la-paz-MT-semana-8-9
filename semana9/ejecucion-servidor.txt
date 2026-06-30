@@ -1,0 +1,8 @@
+Al ejecutar http://localhost:3000 me aparece el suguiente mensaje:
+Servidor activo y funcionando 
+En la terminal me aparece servidor ejecutandose en puerto 3000
+
+Al ejecutar http://localhost:3000/estado me aparece el siguiente mensaje:
+{"estado":"Servidor funcionando","servicio":"API comunitaria"}
+
+
